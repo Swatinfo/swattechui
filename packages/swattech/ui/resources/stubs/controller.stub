@@ -1,0 +1,39 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\Routing\Controller;
+
+final class {{controller_name}} extends Controller
+{
+    /**
+     * Display the view.
+     *
+     * @return \Illuminate\View\View
+     */
+    public function index()
+    {
+        return view('{{view_name}}');
+    }
+
+    /**
+     * Process the form submission.
+     *
+     * @param \Illuminate\Http\Request $request
+     * @return \Illuminate\Http\RedirectResponse
+     */
+    public function store(Request $request)
+    {
+        // Validate the request
+        $validated = $request->validate([
+            // Add validation rules here
+        ]);
+
+        // Process the request
+
+        return redirect()->back()->with('success', 'Form submitted successfully!');
+    }
+}

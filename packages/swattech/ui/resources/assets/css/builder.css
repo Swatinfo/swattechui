@@ -1,0 +1,192 @@
+/**
+ * SwatTechUI Builder Styles
+ * Custom CSS for the UI builder interface
+ */
+
+/* Builder Canvas */
+.builder-canvas {
+    min-height: 600px;
+    border: 2px dashed #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    position: relative;
+    background-color: #f8f8f8;
+}
+
+.canvas-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #888;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Component Palette */
+.component-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.component-item {
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: grab;
+    transition: background-color 0.2s ease-in-out;
+    user-select: none;
+}
+
+.component-item:hover {
+    background-color: #f0f0f0;
+    border-color: #7367f0;
+}
+
+.component-item:active {
+    cursor: grabbing;
+    background-color: #e8e8e8;
+}
+
+/* Builder Components */
+.builder-component {
+    margin-bottom: 15px;
+    position: relative;
+    border: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+.builder-component:hover {
+    border: 1px dashed #7367f0;
+}
+
+.builder-component.selected {
+    border: 1px solid #7367f0;
+    box-shadow: 0 0 0 4px rgba(115, 103, 240, 0.1);
+}
+
+.component-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 4px 4px 0 0;
+}
+
+.component-title {
+    font-weight: 500;
+    color: #666;
+}
+
+.component-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.component-actions button {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: #666;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.component-actions button:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-delete:hover {
+    color: #ea5455;
+}
+
+.btn-edit:hover {
+    color: #7367f0;
+}
+
+/* Row and Column */
+.column-placeholder {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+    margin: 10px 0;
+    color: #888;
+    text-align: center;
+}
+
+/* Properties Panel */
+.properties-panel {
+    padding: 10px;
+    min-height: 300px;
+}
+
+.properties-placeholder {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+}
+
+/* Form Components */
+.form-placeholder {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+    color: #888;
+    text-align: center;
+    margin: 15px 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .builder-canvas {
+        min-height: 400px;
+    }
+}
+
+/* Dark mode adjustments */
+.dark-layout .builder-canvas {
+    background-color: #283046;
+    border-color: #404656;
+}
+
+.dark-layout .canvas-placeholder,
+.dark-layout .column-placeholder,
+.dark-layout .form-placeholder,
+.dark-layout .properties-placeholder {
+    color: #b4b7bd;
+}
+
+.dark-layout .component-item {
+    background-color: #283046;
+    border-color: #404656;
+}
+
+.dark-layout .component-item:hover {
+    background-color: #242b3d;
+    border-color: #7367f0;
+}
+
+.dark-layout .component-header {
+    background-color: #242b3d;
+    border-color: #404656;
+}
+
+.dark-layout .component-title {
+    color: #d0d2d6;
+}
+
+.dark-layout .component-actions button {
+    color: #b4b7bd;
+}
+
+.dark-layout .component-actions button:hover {
+    background-color: #323b54;
+}

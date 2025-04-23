@@ -1,0 +1,2 @@
+Route::get('/{{route_path}}', [\App\Http\Controllers\{{controller_name}}::class, 'index'])->name('{{route_name}}');
+Route::post('/{{route_path}}', [\App\Http\Controllers\{{controller_name}}::class, 'store'])->name('{{route_name}}.store');
